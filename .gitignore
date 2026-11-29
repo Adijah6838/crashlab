@@ -1,0 +1,4 @@
+﻿__pycache__/
+*.pyc
+states_rs/target/
+test_trace.txt
